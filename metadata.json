@@ -1,0 +1,6 @@
+{
+  "name": "PAC Engineering",
+  "description": "บริษัท แพค เอ็นจิเนียริ่ง เซอร์วิส จำกัด — ผู้เชี่ยวชาญด้านการออกแบบ ติดตั้ง และให้คำปรึกษาระบบปรับอากาศ ระบบน้ำร้อน และวิศวกรรมประหยัดพลังงาน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,3 +1,10 @@
+import heroFallbackImg from '../assets/images/hero_pac_engineering_1798020579993.jpg';
+import frenergyFallbackImg from '../assets/images/product_pac_frenergy_1798020579936.jpg';
+import pooltemperFallbackImg from '../assets/images/product_pac_pooltemper_1798020581032.jpg';
+import hybridVrfFallbackImg from '../assets/images/product_pac_hybrid_vrf_1798020580941.jpg';
+import heatpumpFallbackImg from '../assets/images/product_pac_heatpump_1798020582684.jpg';
+import resortFallbackImg from '../assets/images/project_luxury_resort_1798020581787.jpg';
+
 export type ProductCategory = 'all' | 'hot-water' | 'hvac-vrf' | 'pool-industrial';
 
 export interface ProductSpec {
@@ -100,12 +107,12 @@ export interface FaqItem {
 }
 
 export const LOCAL_FALLBACK_IMAGES = {
-  hero: '/src/assets/images/hero_pac_engineering_1798020579993.jpg',
-  frenergy: '/src/assets/images/product_pac_frenergy_1798020579936.jpg',
-  pooltemper: '/src/assets/images/product_pac_pooltemper_1798020581032.jpg',
-  hybridVrf: '/src/assets/images/product_pac_hybrid_vrf_1798020580941.jpg',
-  heatpump: '/src/assets/images/product_pac_heatpump_1798020582684.jpg',
-  resort: '/src/assets/images/project_luxury_resort_1798020581787.jpg',
+  hero: heroFallbackImg,
+  frenergy: frenergyFallbackImg,
+  pooltemper: pooltemperFallbackImg,
+  hybridVrf: hybridVrfFallbackImg,
+  heatpump: heatpumpFallbackImg,
+  resort: resortFallbackImg,
 };
 
 export const COMPANY_INFO = {
